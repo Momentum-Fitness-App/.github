@@ -19,8 +19,7 @@ File paths below are in [momentum-app](https://github.com/Momentum-Fitness-App/m
 
 | Who | Owns |
 | --- | --- |
-| [@makbn](https://github.com/makbn) | iPhone and Apple Watch apps, design system, overall product |
-| [@BeardedDonut](https://github.com/BeardedDonut) | Backend, database, API performance, Explore map, hosting, `gearscraper`, `hikescraper` |
+| [@makbn](https://github.com/makbn) | iPhone and Apple Watch apps, design system, overall product; backend, database, API performance, Explore map, hosting, `gearscraper`, `hikescraper` |
 | [@MajeedAskari](https://github.com/MajeedAskari) | Android phone and Wear OS apps (mirroring iOS) |
 
 ## Repositories
@@ -28,8 +27,8 @@ File paths below are in [momentum-app](https://github.com/Momentum-Fitness-App/m
 | Repository | What it is | Owner |
 | --- | --- | --- |
 | [momentum-app](https://github.com/Momentum-Fitness-App/momentum-app) | The monorepo: API contract (`api/openapi.yaml`), Spring Boot backend, iOS + watchOS apps, Android + Wear OS apps | everyone, per folder |
-| [gearscraper](https://github.com/Momentum-Fitness-App/gearscraper) | Builds the gear catalogue: current retail models plus 2015–2024 models from review archives, with specs and images | @BeardedDonut |
-| [hikescraper](https://github.com/Momentum-Fitness-App/hikescraper) | Builds one JSON file per hiking route or trail from OpenStreetMap regional extracts (not AllTrails) | @BeardedDonut |
+| [gearscraper](https://github.com/Momentum-Fitness-App/gearscraper) | Builds the gear catalogue: current retail models plus 2015–2024 models from review archives, with specs and images | @makbn |
+| [hikescraper](https://github.com/Momentum-Fitness-App/hikescraper) | Builds one JSON file per hiking route or trail from OpenStreetMap regional extracts (not AllTrails) | @makbn |
 
 ## Your first day
 
@@ -39,14 +38,14 @@ File paths below are in [momentum-app](https://github.com/Momentum-Fitness-App/m
    `feature_list.md` (what exists, per platform), `ios/DESIGN.md` (the design system for every
    client), then your area's `CLAUDE.md` (`backend/`, `ios/`, `android/`).
 3. **Clone and set your role.** In `momentum-app`, copy `.claude/settings.local.json.example` to
-   `.claude/settings.local.json` and set `MOMENTUM_ROLE` to `backend`, `apple` or `android`.
+   `.claude/settings.local.json` and set `MOMENTUM_ROLE` to `apple` (iPhone, Watch and backend) or `android`.
    Claude Code then runs `tools/sync-check.py` at every session start and tells you what the others
    changed that you have to follow.
 4. **Run your part** with the quick start in `README.md`. The backend needs JDK 21 and Docker; the
    Apple apps need Xcode 26.1+ and XcodeGen.
 5. **Say hello** in Discussions and pick an item from your `sync/` queue or `feature_list.md`.
 
-### Rules that keep three people in sync
+### Rules that keep us in sync
 
 - `api/openapi.yaml` is the contract. Change it first, add a `sync/` entry for everyone who must
   follow, run `./generate-api.sh`. CI rejects a contract change without a `sync/` entry.
@@ -103,8 +102,7 @@ pip install -e ".[dev]" && pytest
 ## Backend hosting
 
 Production is served from `momentum.makbn.com` through a Cloudflare Tunnel and deployed by hand
-today. The backend maintainer's next job is to automate that: either a CI deploy to the current
-host, or moving the backend to @BeardedDonut's environment behind the same hostname. The full
-current setup, both options step by step, and the open backend work are in
+today. The next backend job (@makbn) is to automate that with a CI deploy to the current host.
+The full current setup, the steps, and the open backend work are in
 [`organization.md`](https://github.com/Momentum-Fitness-App/.github/blob/main/profile/README.md)
 (members only). Decide in Discussions.
