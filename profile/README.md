@@ -19,8 +19,8 @@ File paths below are in [momentum-app](https://github.com/Momentum-Fitness-App/m
 
 | Who | Owns |
 | --- | --- |
-| [@makbn](https://github.com/makbn) | iPhone and Apple Watch apps, design system, overall product; hosting, `gearscraper`, `hikescraper` |
-| [@MajeedAskari](https://github.com/MajeedAskari) | Backend, database, API performance, Explore map |
+| [@makbn](https://github.com/makbn) | iPhone and Apple Watch apps, design system, overall product; production host, `gearscraper`, `hikescraper` |
+| [@MajeedAskari](https://github.com/MajeedAskari) | Backend, database, API performance, Explore map; Cloudflare (tunnel, DNS, caching) |
 
 **Paused since 2026-12-06:** the Android, Wear OS and Garmin apps. Nobody builds them for now; `sync/`
 entries mark Android and Wear OS `paused` so the backlog is kept for when they resume.
@@ -36,7 +36,7 @@ entries mark Android and Wear OS `paused` so the backlog is kept for when they r
 ## Your first day
 
 1. **Get access:** an invite to this organization; backend maintainers also need the production
-   host and the Cloudflare account (ask @makbn).
+   host (ask @makbn) and the Cloudflare account (ask @MajeedAskari).
 2. **Read, in this order:** `README.md` (setup), `CLAUDE.md` (how we work together),
    `feature_list.md` (what exists, per platform), `ios/DESIGN.md` (the design system for every
    client), then your area's `CLAUDE.md` (`backend/`, `ios/`, `android/`).
